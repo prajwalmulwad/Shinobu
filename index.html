@@ -162,3 +162,12 @@ addEventListener('blur',()=>k={});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){quiet();J.pause()}else music(cur)});
 reset();size();requestAnimationFrame(n=>{last=n;loop(n)});
 </script>
+<script>
+document.getElementById('s').addEventListener('click', () => {
+  const page = document.documentElement;
+  const full = page.requestFullscreen || page.webkitRequestFullscreen;
+  if (full && !document.fullscreenElement) {
+    try { const q = full.call(page); q && q.catch(() => {}); } catch (e) {}
+  }
+});
+</script>
